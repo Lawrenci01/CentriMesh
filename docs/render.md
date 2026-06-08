@@ -31,13 +31,13 @@ https://your-frontend.vercel.app,http://localhost:5173
 After deploy, set the frontend API base URL to:
 
 ```txt
-https://YOUR_RENDER_SERVICE.onrender.com/api/v1
+https://centrimeshx.onrender.com/api/v1
 ```
 
 The backend root should return a welcome message, and the Render health check should pass at:
 
 ```txt
-https://YOUR_RENDER_SERVICE.onrender.com/healthz
+https://centrimeshx.onrender.com/healthz
 ```
 
 ## Demo Accounts

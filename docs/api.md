@@ -13,7 +13,7 @@ http://localhost:8000/api/v1
 Render backend:
 
 ```txt
-https://YOUR_RENDER_SERVICE.onrender.com/api/v1
+https://centrimeshx.onrender.com/api/v1
 ```
 
 Android emulator:
@@ -31,7 +31,7 @@ flutter run --dart-define=SENTRYMESH_API_BASE_URL=http://10.0.2.2:8000/api/v1
 Render Flutter/web example:
 
 ```sh
-flutter run --dart-define=SENTRYMESH_API_BASE_URL=https://YOUR_RENDER_SERVICE.onrender.com/api/v1
+flutter run --dart-define=SENTRYMESH_API_BASE_URL=https://centrimeshx.onrender.com/api/v1
 ```
 
 All request and response bodies use JSON unless noted.
@@ -435,6 +435,12 @@ The Flutter base URL should include `/api/v1`:
 
 ```sh
 flutter run --dart-define=SENTRYMESH_API_BASE_URL=http://10.0.2.2:8000/api/v1
+```
+
+For the live Render backend, use:
+
+```sh
+flutter run --dart-define=SENTRYMESH_API_BASE_URL=https://centrimeshx.onrender.com/api/v1
 ```
 
 ## Implemented Now
