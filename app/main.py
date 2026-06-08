@@ -22,10 +22,10 @@ if settings.BACKEND_CORS_ORIGINS:
 app.include_router(api_router, prefix=settings.API_V1_STR)
 
 @app.get("/")
-def root():
+async def root():
     return {"message": "Welcome to SentryMesh API", "version": "1.0.0"}
 
 
 @app.get("/healthz")
-def healthz():
+async def healthz():
     return {"status": "ok"}

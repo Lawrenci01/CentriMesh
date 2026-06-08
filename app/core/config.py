@@ -1,6 +1,6 @@
-from typing import List, Union
+from typing import Annotated, List, Union
 from pydantic import Field, field_validator
-from pydantic_settings import BaseSettings
+from pydantic_settings import BaseSettings, NoDecode
 
 class Settings(BaseSettings):
     API_V1_STR: str = "/api/v1"
@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     
     # BACKEND_CORS_ORIGINS is a JSON-formatted list of origins
     # e.g: '["http://localhost", "http://localhost:4200", "http://localhost:3000"]'
-    BACKEND_CORS_ORIGINS: List[str] = Field(default_factory=list)
+    BACKEND_CORS_ORIGINS: Annotated[List[str], NoDecode] = Field(default_factory=list)
 
     @field_validator("BACKEND_CORS_ORIGINS", mode="before")
     @classmethod
